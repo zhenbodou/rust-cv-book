@@ -1,0 +1,29 @@
+[book]
+title = "Rust 计算机视觉实战:从入门到企业级专家"
+authors = ["CV Learner"]
+description = "一本面向 Rust 开发者的计算机视觉系统学习手册,涵盖基础理论、经典算法、深度学习、企业级工程化与实战项目"
+language = "zh-CN"
+src = "src"
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+git-repository-url = ""
+edit-url-template = ""
+mathjax-support = true
+
+[output.html.fold]
+enable = true
+level = 1
+
+[output.html.playground]
+editable = false
+copyable = true
+copy-js = true
+line-numbers = true
+
+[output.html.search]
+enable = true
+limit-results = 30
+use-boolean-and = true
+boost-title = 2
